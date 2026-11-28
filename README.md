@@ -49,4 +49,4 @@ Six unit tests cover depth conversion, geometry, invalid samples, masks, and bou
 
 ## License
 
-See [LICENSE.md](LICENSE.md) and [THIRD_PARTY.md](THIRD_PARTY.md). Model weights and datasets are not included.
+Licensed under the [GNU Affero General Public License v3.0](LICENSE). See [THIRD_PARTY.md](THIRD_PARTY.md) for dependency information. Model weights and datasets are not included.
